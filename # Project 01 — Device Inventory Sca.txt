@@ -1,0 +1,26 @@
+# Project 01 — Device Inventory Scanner
+
+## What it does
+Stores a homelab device inventory as a Python dictionary, loops through
+each device, evaluates UP/DOWN status, prints a formatted table to the
+terminal, and writes the results to a text file on disk.
+
+## Why I built it
+First project in a hands-on Python learning path built around real
+networking and field engineering work. Built by running, breaking,
+and fixing real code.
+
+## Concepts covered
+- Lists and indexing
+- Dictionaries (key-value pairs)
+- For loops with .items()
+- f-strings
+- Conditional expressions (ternary)
+- File I/O with open() and with
+
+## Sample output
+R1   | 192.168.1.1 | UP
+SW1  | 192.168.1.2 | UP
+SW2  | 192.168.1.3 | UP
+FW1  | 192.168.1.4 | DOWN
+WAP1 | 192.168.1.5 | UP
